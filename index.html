@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#8c1722">
+  <title>古迹时空导游 - 静态演示版</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar" id="topbar">
+      <button class="brand-button" type="button" data-action="home" aria-label="返回首页">
+        <span class="brand-seal" aria-hidden="true">古</span>
+        <span>
+          <strong>古迹时空导游</strong>
+          <small>静态演示版</small>
+        </span>
+      </button>
+      <button class="round-button" type="button" data-action="show-info" aria-label="查看演示说明">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 10.5v6"></path><path d="M12 7.5h.01"></path></svg>
+      </button>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="主导航">
+      <button type="button" data-nav="home" class="nav-item is-active">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 3l8.5 7.5"></path><path d="M5.5 9.5V21h13V9.5"></path><path d="M9.5 21v-7h5v7"></path></svg>
+        <span>首页</span>
+      </button>
+      <button type="button" data-nav="sights" class="nav-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2Z"></path><path d="M9 3v16M15 5v16"></path></svg>
+        <span>景点</span>
+      </button>
+      <button type="button" data-nav="recognize" class="nav-item nav-item-primary">
+        <span class="scan-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"></path><circle cx="12" cy="12" r="3"></circle></svg>
+        </span>
+        <span>识别</span>
+      </button>
+      <button type="button" data-nav="profile" class="nav-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg>
+        <span>我的</span>
+      </button>
+    </nav>
+  </div>
+
+  <input id="camera-input" class="visually-hidden" type="file" accept="image/*" capture="environment">
+  <input id="upload-input" class="visually-hidden" type="file" accept="image/*">
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>此演示版需要浏览器启用 JavaScript 才能运行。</noscript>
+</body>
+</html>
